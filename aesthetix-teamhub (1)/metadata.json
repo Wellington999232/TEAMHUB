@@ -1,0 +1,8 @@
+{
+  "name": "Aesthetix TeamHub",
+  "description": "A high-performance command center for aesthetic clinics with multi-state teams, featuring real-time chat, task delegation with rewards, and department-driven communities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
